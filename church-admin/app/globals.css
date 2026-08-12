@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  /* Ink — warm near-black used for text and dark sections */
+  --ink: #24291f;
+  /* Paper — warm off-white background */
+  --paper: #f6f1e6;
+  --paper-dim: #efe8d8;
+  /* Brass — primary accent, like candlelight on brass fittings */
+  --brass: #b1852f;
+  --brass-dark: #8f6a24;
+  /* Sage — secondary accent for community/growth touches */
+  --sage: #5c7a5f;
+  --sage-dark: #48603f;
+  /* Utility */
+  --line: #ddd3ba;
+  --muted: #6f6a5a;
+  --white: #fffdf8;
+
+  --font-display: var(--font-fraunces);
+  --font-body: var(--font-work-sans);
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-paper-dim: var(--paper-dim);
+  --color-brass: var(--brass);
+  --color-brass-dark: var(--brass-dark);
+  --color-sage: var(--sage);
+  --color-sage-dark: var(--sage-dark);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+/* The arch is the site's recurring signature shape — echoing a chapel
+   window or doorway. Used on cards, the hero panel, and section dividers. */
+.arch-top {
+  border-top-left-radius: 999px 80px;
+  border-top-right-radius: 999px 80px;
+}
+
+.focus-ring:focus-visible {
+  outline: 3px solid var(--brass);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
